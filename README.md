@@ -124,3 +124,12 @@ Thank you for exploring **Awesome-IT-Infrastructure-Landscape-Automation**! 🙏
 - 📢 **Sharing** it with your DevOps, SRE, and platform engineering teams
 
 ☕ **Buy me a coffee / Sponsor:** [GitHub Sponsors — @ishandutta2007](https://github.com/sponsors/ishandutta2007)
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-IT-Infrastructure-Landscape-Automation&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-IT-Infrastructure-Landscape-Automation_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-IT-Infrastructure-Landscape-Automation_growth.svg">
+  </picture>
+</a>
